@@ -1,0 +1,9 @@
+beautifulsoup4
+curl_cffi
+fastmcp
+lxml
+openai
+playwright
+playwright-stealth
+python-dotenv
+uvicorn

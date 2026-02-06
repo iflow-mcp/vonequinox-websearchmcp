@@ -1,5 +1,5 @@
 [project]
-name = "websearchmcp"
+name = "iflow-mcp_vonequinox-websearchmcp"
 version = "0.1.0"
 description = "MCP (Model Context Protocol) web search server (Brave search + fetch tools)"
 readme = "README.md"
@@ -15,3 +15,6 @@ dependencies = [
   "python-dotenv",
   "uvicorn",
 ]
+
+[project.scripts]
+sotasearch = "SOTASearch:main"

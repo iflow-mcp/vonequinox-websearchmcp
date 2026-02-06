@@ -1,0 +1,9 @@
+README.md
+SOTASearch.py
+pyproject.toml
+iflow_mcp_vonequinox_websearchmcp.egg-info/PKG-INFO
+iflow_mcp_vonequinox_websearchmcp.egg-info/SOURCES.txt
+iflow_mcp_vonequinox_websearchmcp.egg-info/dependency_links.txt
+iflow_mcp_vonequinox_websearchmcp.egg-info/entry_points.txt
+iflow_mcp_vonequinox_websearchmcp.egg-info/requires.txt
+iflow_mcp_vonequinox_websearchmcp.egg-info/top_level.txt
